@@ -1,0 +1,9 @@
+include README.md README.es.md LICENSE AGENTS.md CONTRIBUTING.md SECURITY.md THIRD_PARTY_NOTICES.md
+include .env.example .gitignore .gitattributes .dockerignore
+recursive-include docs *.md *.svg
+recursive-include .agents *.md
+recursive-include scripts *.py *.ps1 *.sh
+recursive-include .github *.yml *.md
+recursive-include tests *.py
+include mcp_academic_server/Dockerfile
+global-exclude *.py[cod]

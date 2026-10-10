@@ -1,0 +1,13 @@
+.git
+.venv
+.env
+.env.*
+data
+Proyectos
+Metadatos
+__pycache__
+*.pyc
+tests
+dist
+build
+*.egg-info

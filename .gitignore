@@ -1,0 +1,39 @@
+# Credentials and account state
+.env
+.env.*
+!.env.example
+**/service_account*.json
+**/storage_state*.json
+**/master_token*.json
+**/cookies*.json
+**/credentials*.json
+*.pem
+*.key
+.notebooklm/
+secrets/
+
+# Private research state and third-party datasets
+data/
+Proyectos/
+Metadatos/
+Biblioteca_Local/
+*.csv
+*.pdf
+*receipt*.json
+
+# Python and editor output
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

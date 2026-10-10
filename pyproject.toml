@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "literature-scout"
+version = "1.0.0"
+description = "Agent-ready academic discovery, local LLM screening, and optional Zotero and NotebookLM integration"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Johnny Garcia"}]
+keywords = ["academic", "literature-review", "openalex", "ollama", "mcp", "zotero"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+  "Topic :: Scientific/Engineering :: Information Analysis",
+]
+dependencies = [
+  "requests>=2.32,<3",
+  "python-dotenv>=1.2,<2",
+  "ollama>=0.6.3,<1",
+  "pyzotero>=1.15,<2",
+]
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.28,<2"]
+notebooklm = ["notebooklm-py[browser]>=0.8.4,<1"]
+all = ["mcp>=1.28,<2", "notebooklm-py[browser]>=0.8.4,<1"]
+dev = ["pytest>=8,<10", "ruff>=0.12,<1", "build>=1.2,<2"]
+
+[project.scripts]
+lit-scout = "tools.cli:main"
+literature-scout = "tools.cli:main"
+
+[project.urls]
+Repository = "https://github.com/johnnyzxc5/literature-scout"
+Issues = "https://github.com/johnnyzxc5/literature-scout/issues"
+
+[tool.setuptools.packages.find]
+include = ["tools*", "mcp_academic_server*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"
+
+[tool.ruff]
+target-version = "py310"
+line-length = 110
+
+[tool.ruff.lint]
+select = ["E9", "F"]
+ignore = ["E402"]
