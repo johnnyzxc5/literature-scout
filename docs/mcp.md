@@ -8,6 +8,21 @@ lit-scout --env-file /private/path/.env mcp --transport streamable-http
 lit-scout --env-file /private/path/.env mcp --transport sse
 ```
 
+For a client that starts the server by itself with stdio, the configuration usually looks like this:
+
+```json
+{
+  "mcpServers": {
+    "literature-scout": {
+      "command": "/absolute/path/to/.venv/bin/lit-scout",
+      "args": ["--env-file", "/absolute/path/to/my/.env", "mcp"]
+    }
+  }
+}
+```
+
+On Windows use the absolute `.venv\Scripts\lit-scout.exe` path. Configure per-user paths; the example is not a file to copy unchanged.
+
 HTTP binds to `127.0.0.1:8080` by default. Streamable HTTP uses `/mcp`; legacy SSE uses `/sse` with its companion message endpoint. Choose the transport supported by your client.
 
 | MCP tool | Provider/configuration |

@@ -1,5 +1,23 @@
 # Configuration
 
+## Install only what you need
+
+Both bootstrap scripts install all integrations in `.venv`, create an empty private `.env` without overwriting one, and run a **synthetic offline demo**. They do not authenticate accounts or download a model. For the core tools only, pass `-Extras ""` on Windows or `""` to the shell script.
+
+To install by hand:
+
+```sh
+python -m venv .venv
+# Activate .venv for your shell, or use its Python executable directly.
+python -m pip install -e ".[all]"
+lit-scout init
+lit-scout demo
+```
+
+Activate with `.venv\Scripts\Activate.ps1` on Windows or `source .venv/bin/activate` in Bash/Zsh. If activation is restricted, use `.venv\Scripts\lit-scout.exe` or `.venv/bin/lit-scout` directly.
+
+## Keys and settings
+
 Run `lit-scout init` once in your checkout or working directory. It creates an empty `.env` and private output folders, and preserves any existing `.env`. Shell environment variables override the file. `.env.example` documents the same defaults.
 
 Use `lit-scout --env-file /absolute/path/to/.env --data-dir /private/output run ...` to select another user's configuration. Global options go before the command. For direct Python scripts, use `LITERATURE_SCOUT_ENV_FILE` and `LITERATURE_SCOUT_DATA_DIR`. Relative paths resolve against the process working directory; use absolute paths for unattended agents and multiple installations.
