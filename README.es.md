@@ -8,14 +8,11 @@ Literature Scout hace la primera pasada por ti. Busca en [OpenAlex](https://open
 
 ```mermaid
 flowchart LR
-    A[Describes<br>lo que buscas] --> B[Búsqueda en<br>OpenAlex]
-    B --> C{¿Parece una<br>fuente seria?}
-    C -- sí --> D{¿Trata de<br>tu tema?}
-    D -- sí --> E{¿Una segunda<br>revisión coincide?}
-    E -- sí --> F[Lista con prioridades<br>y razones]
-    C -- no --> G[Descartado,<br>con la razón]
-    D -- no --> G
-    E -- no --> G
+    A[Describes lo<br>que buscas] --> B[Búsqueda en<br>OpenAlex]
+    B --> C[¿Fuente<br>seria?]
+    C --> D[¿Trata de<br>tu tema?]
+    D --> E[Segunda<br>revisión]
+    E --> F[Lista con<br>razones]
 ```
 
 Funciona en Windows, macOS y Linux, desde la terminal o desde un agente de IA.

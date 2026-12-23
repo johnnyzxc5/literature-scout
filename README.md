@@ -13,14 +13,11 @@ Literature Scout does the first pass for you. It searches in [OpenAlex](https://
 
 ```mermaid
 flowchart LR
-    A[You describe<br>what you look for] --> B[Search in<br>OpenAlex]
-    B --> C{Does it look like<br>a serious source?}
-    C -- yes --> D{Is it about<br>your topic?}
-    D -- yes --> E{Does a second<br>review agree?}
-    E -- yes --> F[A list with priorities<br>and reasons]
-    C -- no --> G[Discarded,<br>with the reason]
-    D -- no --> G
-    E -- no --> G
+    A[You describe<br>what you want] --> B[Search in<br>OpenAlex]
+    B --> C[Serious<br>source?]
+    C --> D[About your<br>topic?]
+    D --> E[Second<br>review]
+    E --> F[List with<br>reasons]
 ```
 
 It works on Windows, macOS and Linux, from the terminal or from an AI agent.
