@@ -11,14 +11,7 @@
 
 Literature Scout does the first pass for you. It searches in [OpenAlex](https://openalex.org), and a language model that runs on your own computer reads each title and abstract. For every paper it writes down whether it kept it or not, and why. Then you read the reasons, and you decide.
 
-```mermaid
-flowchart LR
-    A[You describe<br>what you want] --> B[Search in<br>OpenAlex]
-    B --> C[Serious<br>source?]
-    C --> D[About your<br>topic?]
-    D --> E[Second<br>review]
-    E --> F[List with<br>reasons]
-```
+![You describe what you want. The tool searches in OpenAlex, checks if each source looks serious and if it is about your topic, reviews it a second time, and gives you a list with the reasons](docs/assets/how-it-works.svg)
 
 It works on Windows, macOS and Linux, from the terminal or from an AI agent.
 

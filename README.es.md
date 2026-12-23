@@ -6,14 +6,7 @@
 
 Literature Scout hace la primera pasada por ti. Busca en [OpenAlex](https://openalex.org), y un modelo de lenguaje que funciona en tu propia computadora lee cada título y cada resumen. De cada artículo escribe si lo conservó o no, y por qué. Después tú lees las razones y decides.
 
-```mermaid
-flowchart LR
-    A[Describes lo<br>que buscas] --> B[Búsqueda en<br>OpenAlex]
-    B --> C[¿Fuente<br>seria?]
-    C --> D[¿Trata de<br>tu tema?]
-    D --> E[Segunda<br>revisión]
-    E --> F[Lista con<br>razones]
-```
+![Describes lo que buscas. La herramienta busca en OpenAlex, comprueba si cada fuente parece seria y si trata de tu tema, la revisa por segunda vez y te da una lista con las razones](docs/assets/how-it-works.es.svg)
 
 Funciona en Windows, macOS y Linux, desde la terminal o desde un agente de IA.
 
